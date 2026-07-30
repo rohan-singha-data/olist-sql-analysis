@@ -1,12 +1,12 @@
 -- =====================================================
 -- SECTION 6: ADVANCED (OPTIONAL)
--- These queries use concepts not yet learned
+-- These queries use concepts ||Not yet learned||
 -- (multi-table JOIN + CASE combined, window functions).
--- Complete these after mastering the required concepts.
+-- STILL IN PROGRESS...
 -- =====================================================
 
 -- Q21. Which sellers have many orders but a low average review score?
--- Concept: CASE, JOIN across 3 tables, AVG
+-- Concepts: CASE, JOIN across 3 tables, AVG
 SELECT
     s.seller_id,
     COUNT(DISTINCT oi.order_id) AS total_orders,
